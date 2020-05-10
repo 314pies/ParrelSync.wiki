@@ -1,1 +1,1 @@
-Argument
+Argument are a custom string that can be set up for different clone project, which can be very handy for speeding up the testing process. 
