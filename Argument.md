@@ -1,1 +1,1 @@
-Argument are a custom string that can be set up each individual clone, which can be very handy for speeding up the testing process. Argument can be a simple string like scene name, "client"/"server", or it can be a complex json representing the loadout of a character.
+Argument are a custom string that can be set up each individual clone, which can be very handy for speeding up the testing process. Argument can be a simple string like "client"/"server", scene name, or it can be a complex json representing the loadout of a character.
