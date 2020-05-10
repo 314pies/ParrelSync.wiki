@@ -3,5 +3,5 @@ To install, simply download .unitypackage from the [latest release](https://gith
 To update, delete ParrelSync folder in Asset root folder and import the latest package from release.  
 
 ![test](https://raw.githubusercontent.com/314pies/ParrelSync/master/Images/doc/UpdateButton.png)  
-_There's also a check for update button in the menuitem._
+_There's also a "check for update" button_
 
