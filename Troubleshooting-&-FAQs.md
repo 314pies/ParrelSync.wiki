@@ -14,4 +14,4 @@ Usually Unity delete this file when it quit, but in some case(ex: Unity crashes)
 
 ### Unable to delete cloned projects from ClonesManager window
 
-Try to delete the cloned project folder from file explorer. If it says something like *"The action can't be completed because the file is open in another program..."*, this mean there's probably another Unity editor instance still holding this project. You can follow this [post](https://serverfault.com/a/537762) from ServerFault to find and kill the Unity instance holding it(Type cloned folder name in the "Associated Handlers" field).
+Try to delete the cloned project folder from file explorer. If it says something like *"The action can't be completed because the file is open in another program..."*, this mean there's probably another Unity editor instance still holding this project. You can follow this [post](https://serverfault.com/a/537762) from ServerFault to find and kill the editor instance holding it(Type the cloned folder name in the "Associated Handlers" field).
