@@ -1,6 +1,3 @@
-# TroubleShooting and FAQ
-
-
 ### All the cloned project editor are closed, but ParrelSync shown it's still running and I'm not able to delete or open the cloned project!
 
 
