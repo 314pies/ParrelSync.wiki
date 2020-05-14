@@ -2,7 +2,7 @@
 
 Yes, you can.
 
-### The cloned project isn’t being opened, but ParrelSync shown it's still running and I'm not able to open or delete the cloned project!
+### The cloned project isn’t being opened, but ParrelSync show it's still running and I'm not able to open or delete the cloned project!
 
 When this happen, in the ClonesManager window, click "View Folder" to see whether is there a ```Temp``` folder exist in the clone's project root folder. If so, try to delete it and you should be good to go.  
 
