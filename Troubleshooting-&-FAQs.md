@@ -1,11 +1,8 @@
-# TroubleShooting and FAQ
-
 ### Can I delete the cloned projects folder from file explorer without using ClonesManager window?
 
 Yes, you can.
 
 ### All the cloned project editor are closed, but ParrelSync shown it's still running and I'm not able to delete or open the cloned project!
-
 
 When this happen, in the ClonesManager window, click "View Folder" to see whether is there a "Temp" folder exist in the clone's project root folder. If so, try to delete it and you should be good to go.  
 
@@ -14,4 +11,5 @@ Usually Unity delete this file when it quit, but in some case(ex: Unity crashes)
 
 ### Unable to delete cloned projects from ClonesManager window
 
-Try to delete the cloned project folder from file explorer. If it says something like *"The action can't be completed because the file is open in another program..."*, this mean there's probably another Unity editor instance still holding this project. You can follow this [post](https://serverfault.com/a/537762) from ServerFault to find and kill the editor instance holding it (Type the cloned folder name in the "Associated Handlers" field).
+Try to delete the cloned project folder from file explorer. If it says something like *"The action can't be completed because the file is open in another program..."*, this mean there's probably another Unity editor instance still holding this project.  
+You can follow this [post](https://serverfault.com/a/537762) from ServerFault to find and kill the Unity instance holding it (For the "Associated Handlers" field, type the folder name of the cloned project).
