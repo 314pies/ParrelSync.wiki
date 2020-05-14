@@ -15,5 +15,5 @@ Try to delete the cloned project folder from the file explorer. If it says somet
 You can follow this [post](https://serverfault.com/a/537762) from ServerFault to find and kill the Unity instance holding it (For the "Associated Handlers" field, type the folder name of the cloned project).
 
 ### Should cloned projects be ignored by the version-control system(ex: git)?
-Yes it should. If the cloned projects are inside the folder with version-control, ignore it (cloned project folders are placed right next to the original project folders).  
+Yes it should. If the cloned projects are inside the folder with version-control, ignore it (cloned project folders are placed right next to the original project folder).  
 Take git as example, you may want to add ```*_clone_[0-9]*/``` to your ```.gitignore```
