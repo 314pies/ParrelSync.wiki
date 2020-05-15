@@ -1,4 +1,4 @@
-[[Installation and Update]]<br>
+* [[Installation and Update]]
 <details open>
 <summary>API Usages</summary>
 
@@ -6,4 +6,4 @@
 * [[Argument]]<br>
 </details>  
 
-[Troubleshooting & FAQs](https://github.com/314pies/ParrelSync/wiki/Troubleshooting-&-FAQs)<br>
+* [Troubleshooting & FAQs](https://github.com/314pies/ParrelSync/wiki/Troubleshooting-&-FAQs)<br>
