@@ -1,6 +1,6 @@
 ### ClonesManager.IsClone()
 Will return true if this is a cloned project, else false.  
-Here's a example usage:  
+Here's an usage example :  
 ```
 // This should be editor only
 #if UNITY_EDITOR
