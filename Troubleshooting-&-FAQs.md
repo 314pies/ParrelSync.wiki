@@ -11,7 +11,7 @@ Usually Unity will delete this ```Temp``` folder when the project closed, but in
 
 ### Unable to delete cloned projects from ClonesManager window
 
-Try to delete the cloned project folder from the file explorer. If it says something like *"The action can't be completed because the file is open in another program..."*, this mean there's probably another Unity editor instance still holding this project.  
+Try to delete the cloned project folder from the file explorer. If it says something like *"The action can't be completed because the file is open in another program..."*, this mean there's probably another Unity editor instance still holding this project in the background.  
 You can follow this [post](https://serverfault.com/a/537762) from ServerFault to find and kill the Unity instance holding it (For the "Associated Handlers" field, type the folder name of the cloned project).
 
 ### Should cloned project folders be ignored by the version-control system(ex: git)?
