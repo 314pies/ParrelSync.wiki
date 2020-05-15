@@ -7,7 +7,7 @@ Here's an example usage:
 using UnityEngine;
 using ParrelSync;
 
-public class ParrelSyncAutoConnent : MonoBehaviour
+public class MyMultiplayerTestScript: MonoBehaviour
 {
     void Start()
     {
@@ -15,7 +15,7 @@ public class ParrelSyncAutoConnent : MonoBehaviour
             // Automatically connect to local host
         }
         else {
-            // Start local host
+            // Start server
         }
     }
 }
