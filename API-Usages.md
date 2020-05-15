@@ -23,5 +23,5 @@ public class ParrelSyncIsCloneExample : MonoBehaviour
 ```
 
 ### ClonesManager.GetArgument()
-This will return the custom argument set for the cloned project.  
+Will return the custom argument set for the cloned project.  
 Check out the [Argument page](https://github.com/314pies/ParrelSync/wiki/Argument) for more details.
