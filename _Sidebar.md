@@ -2,6 +2,6 @@
 - [[Installation and Update]]  
 - [Troubleshooting & FAQs](https://github.com/314pies/ParrelSync/wiki/Troubleshooting-&-FAQs)  
  
-### API Usages
-- [[API Usages]]<br>
+### APIs
+- [[List of APIs]]<br>
 - [[Argument]]<br>
