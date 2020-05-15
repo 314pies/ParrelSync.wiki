@@ -7,12 +7,12 @@ Here's an example usage:
 using UnityEngine;
 using ParrelSync;
 
-public class ParrelSyncIsCloneExample : MonoBehaviour
+public class ParrelSyncAutoConnent : MonoBehaviour
 {
     void Start()
     {
         if (ClonesManager.IsClone()) {
-            // Connect to local host
+            // Automatically connect to local host
         }
         else {
             // Start local host
