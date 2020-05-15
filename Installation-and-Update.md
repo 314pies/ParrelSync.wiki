@@ -8,6 +8,6 @@ _There's also a "check for update" button_
 
 ### Uninstalling
 To completely remove ParrelSync from the project.  
-Delete all cloned project folders first then delete the ```ParrelSync``` folder from```Asset``` folder.  
+Delete all cloned project folders first then delete the ```ParrelSync``` folder from the ```Asset``` folder.  
 Done!
 
